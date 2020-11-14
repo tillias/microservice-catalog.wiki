@@ -12,3 +12,4 @@ Here are optimized steps:
 `git clone https://github.com/tillias/microservice-catalog.git && cd microservice-catalog`
 4. Launch docker-compose:
 `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD:$PWD"-w="$PWD" docker/compose up`
+5. Copy external ip of your instance and visit http://instance-external-ip:8080
