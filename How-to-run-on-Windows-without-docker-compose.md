@@ -1,4 +1,4 @@
-If you don' want or can't use docker-compose please use this tutorial provided by github.com/mailtonskiran @mailtonskiran
+If you don' want or can't use docker-compose please use this tutorial provided by https://github.com/mailtonskiran (@mailtonskiran)
 
 ## PostgreSQL:
 1. Install postgresql
