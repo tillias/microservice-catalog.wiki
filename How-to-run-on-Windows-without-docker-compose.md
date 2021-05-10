@@ -29,14 +29,16 @@ SERVER_PORT=2080
 ```
 
 ## Pull the docker image:
-docker pull tillias/microcatalog
+`docker pull tillias/microcatalog`
 [Using docker desktop and enabling WSL2 is one of the options]
 
 ## Java Version:
 Make sure you run Java 11 or above
 
 ## Execution Step:
+```
 docker run --network="host" --env-file env.list -p 8080:2080 tillias/microcatalog OR
 docker run --env-file env.list -p 8080:2080 tillias/microcatalog
+```
 
 Note: Wait for some time as it may take some time to take effect and then hit http://localhost:8080
