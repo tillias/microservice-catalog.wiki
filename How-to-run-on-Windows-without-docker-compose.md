@@ -18,13 +18,15 @@ This tutorial is for exclusive Windows OS users
 8. Check if you can login to postgres using pgsql -U postgress (Supply password as 'new_password' (new password that you chose) when asked, \q for quitting postgresql prompt).
 
 ### env.list: Add below entries and create a file called env.list
-`DB_HOST=host.docker.internal`
-`DB_NAME=postgres`
-`DB_PASSWORD=postgres`
-`DB_PORT=5432`
-`DB_USER=postgres`
-`CSP_IMAGE_SRC=*`
-`SERVER_PORT=2080`
+```
+DB_HOST=host.docker.internal
+DB_NAME=postgres
+DB_PASSWORD=postgres
+DB_PORT=5432
+DB_USER=postgres
+CSP_IMAGE_SRC=*
+SERVER_PORT=2080
+```
 
 ## Pull the docker image:
 docker pull tillias/microcatalog
